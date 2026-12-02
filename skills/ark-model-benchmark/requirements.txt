@@ -1,0 +1,5 @@
+# Dependencies for the bundled llm-bench engine (Python 3.9+).
+aiohttp>=3.9
+numpy>=1.24
+matplotlib>=3.7
+tiktoken>=0.5

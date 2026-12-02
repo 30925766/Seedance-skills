@@ -1,0 +1,14 @@
+display_name: "火山方舟文档助手"
+short_description: "解释火山方舟官方文档，辅助模型选型、模型升级分析和代码项目模型引用盘点。"
+
+cli_dependencies:
+  - name: "arkcli"
+    required: true
+    purpose: "查询模型事实、价格、限流、生命周期、账号资源、Endpoint、用量和账单"
+
+bootstrap:
+  arkcli_guide: "https://lf3-static.bytednsdoc.com/obj/eden-cn/psjryh/ljhwZthlaukjlkulzlp/intro/volc.md"
+
+notes:
+  - "执行规则、流程和输出格式只以 ../SKILL.md 为准。"
+  - "本文件仅提供展示信息和依赖元数据，不定义 Skill 行为。"

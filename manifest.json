@@ -1,0 +1,43 @@
+{
+  "name": "ark-official-skills-bundle",
+  "version": "1.0.0",
+  "packaged_at": "2026-12-02",
+  "source_catalog": "https://arkdocs.tos-cn-beijing.volces.com/skills/",
+  "source_docs": "https://console.volcengine.com/ark/region:cn-beijing/docs/ark/ark-document-skills",
+  "requirements": {
+    "node": ">=22.20.0",
+    "npm": "required for skills CLI and seed-audio auto-update"
+  },
+  "skills": [
+    {
+      "name": "ark-docs-assistant",
+      "description": "火山方舟模型信息、选型、升级迁移与代码项目模型替换风险分析",
+      "files": 4
+    },
+    {
+      "name": "ark-docs-reader",
+      "description": "检索并核对火山方舟最新官方文档，保留可核验来源",
+      "files": 3
+    },
+    {
+      "name": "ark-model-benchmark",
+      "description": "评测方舟模型延迟、吞吐与缓存命中率并生成报告",
+      "files": 18
+    },
+    {
+      "name": "sd2-pe",
+      "description": "Seedance 2.0 多模态视频生成提示词优化",
+      "files": 1
+    },
+    {
+      "name": "sd25-pe",
+      "description": "Seedance 2.5 文生视频、多参考、关键帧等提示词优化",
+      "files": 1
+    },
+    {
+      "name": "seed-audio-1-5-pe",
+      "description": "SeedAudio 音频提示词优化",
+      "files": 4
+    }
+  ]
+}
