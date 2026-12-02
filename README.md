@@ -2,9 +2,7 @@
 
 本包收录火山方舟官方发布的 6 个 Agent Skill，整理为可直接分发、可离线安装的独立包。
 
-- 来源目录：`https://arkdocs.tos-cn-beijing.volces.com/skills/`
 - 官方说明：`https://console.volcengine.com/ark/region:cn-beijing/docs/ark/ark-document-skills`
-- 打包日期：2026-12-02
 
 ## 包含内容
 
@@ -65,9 +63,9 @@ npx --yes skills@latest add ./skills --skill '*' --agent '*' -y
 ## 注意事项
 
 - `seed-audio-1-5-pe` 的 `SKILL.md` 内含自升级逻辑：每个会话首次触发时会执行 `npx --yes skills@latest update seed-audio-1-5-pe -y`，把本地副本刷新到官方最新版。失败时会提示并继续使用当前本地版本。如需固定版本不再升级，可删除该段逻辑。
-- 本包为官方 Skill 的原样打包，未修改任何 `SKILL.md` 内容。火山官方可能随时更新 Skill，建议定期从来源目录重新拉取。
 - `ark-model-benchmark/llm_bench/data/sharegpt_pool.txt` 是压测用的公开语料数据集，其中包含第三方代码片段与路径文本，属于数据内容而非本机敏感信息。
 
 ## 来源与许可
 
 Skill 内容版权归火山引擎所有。本分发包仅做整理与再分发，不主张任何权利。使用前请遵守火山引擎相关服务条款。
+
